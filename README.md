@@ -69,4 +69,5 @@ The model was evaluated using Accuracy Score and Confusion Matrix.
    ```bash
    jupyter notebook Breast_Cancer_Wisconsin.ipynb
    ```
-   
+## 📌 Author
+**Samir Mohamed**
